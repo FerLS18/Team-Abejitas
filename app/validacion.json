@@ -1,0 +1,6 @@
+{
+  "pct_horas_decision_distinta": null,
+  "n_muestras": null,
+  "criterio": "Porcentaje de horas en que el GFS interpolado y el modelo de 3 km dan una decisión distinta (apto / no apto), medido contra el WRF en los datos de validación.",
+  "nota": "Completar con el resultado de la celda de validación de Kaggle."
+}

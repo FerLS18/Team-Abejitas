@@ -1,0 +1,28 @@
+# Data de la competencia (se baja de Kaggle, no se sube a GitHub)
+data/*
+!data/README.md
+*.npz
+*.csv
+# ...pero sí se suben los pesos del modelo y los datos de la app
+!models/*.npz
+!app/lagunas.csv
+
+# Caché del GFS y salidas del producto
+gfs_cache.npz
+models/ultimo_gfs.npz
+salidas/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Claves y entorno: NUNCA se suben
+.env
+kaggle.json
+.streamlit/secrets.toml
+app/.streamlit/secrets.toml
+
+# Datos de usuarios del producto (CSV locales, ya cubiertos por *.csv)
