@@ -13,17 +13,17 @@ lenguaje simple si conviene ir, qué día, a qué hora salir de Huaraz, qué lle
 
 | | |
 |---|---|
-| 🎥 **Video pitch (≤ 5 min)** | `PEGAR_ENLACE_DEL_VIDEO` |
-| 🌐 **Producto en línea** | `PEGAR_ENLACE_DE_LA_APP` (o ejecútalo en tu computadora, ver abajo) |
-| 🏆 **Competencia Kaggle** | `PEGAR_ENLACE_DE_KAGGLE` |
-| 📓 **Notebook del modelo** | [`NOMBRE_DEL_NOTEBOOK.ipynb`](NOMBRE_DEL_NOTEBOOK.ipynb) |
+| 🎥 **Video pitch (≤ 5 min)** | https://www.youtube.com/watch?v=epX9O2F0N8E |
+| 🌐 **Producto en línea** | https://team-abejitas-tihrre6erbucwoewndfgeu.streamlit.app/ |
+| 🏆 **Competencia Kaggle** | https://www.kaggle.com/competitions/hackathon-ia-pucp-2026/overview |
+| 📓 **Notebook del modelo en colab** | https://colab.research.google.com/drive/1cy0ShQL2TmytwntX81hT-3xJgKvGdNPa |
 
 ## Equipo
 | Integrante | Rol |
 |---|---|
-| `NOMBRE 1` | Modelo y envío a Kaggle |
-| `NOMBRE 2` | Producto (app) y experiencia de usuario |
-| `NOMBRE 3` | … |
+| `FERNANDO LAZO SOLANO` | Modelo y envío a Kaggle |
+| `OBED BENJAMIN DELGADILLO TARAZONA` | Producto (app) y experiencia de usuario |
+| `TATIANA VALENTINA OSEDA GOMEZ` | … |
 
 ---
 
@@ -91,17 +91,6 @@ Se abre en el navegador, normalmente en http://localhost:8501.
 **Si `models/` aparece con carpetas en vez de archivos** (pasa con algunas descargas en ZIP), ejecuta `python reparar_models.py` desde la raíz del repositorio
 una vez para reconstruir `modelo_ensemble.pt`, `modelo_aux.npz` y `demo_gfs.npz`.
 
-### Opcional (la app funciona sin esto)
-Crea `.streamlit/secrets.toml`. Ese archivo **no se sube al repositorio**.
-```toml
-supabase_url = "https://TU-PROYECTO.supabase.co"   # guardar perfiles, viajes y diario en la nube
-supabase_key = "TU_CLAVE_ANON"
-anthropic_api_key = "TU_CLAVE"                     # Yaku redacta con IA (requiere: pip install anthropic)
-```
-- **Sin Supabase:** los datos se guardan en archivos CSV locales. Para usar Supabase, ejecuta antes
-  [supabase_schema.sql](supabase_schema.sql) en el editor SQL de tu proyecto.
-- **Sin clave de IA:** Yaku responde con reglas en Python, sin costo.
-- **Privacidad:** las condiciones de salud nunca se envían a la IA ni se guardan.
 
 ## Archivos principales
 | Archivo | Qué hace |
